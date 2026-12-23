@@ -124,4 +124,4 @@ git push
 
 - `notify "текст"` — уведомление на телефон через ntfy.
 - `install-monitor` — поставить lm-sensors, stress-ng, smartmontools.
-- `check-hw` — температуры и 
+- `check-hw` — температуры и S.M.A.R.T. дисков.
